@@ -1,7 +1,3 @@
-//<<<<<<< HEAD
-﻿using cadastro_de_veiculos.Persistencia;
-//=======
-//>>>>>>> b71b822cfa4e085a4d227292ae4721a62a910c3
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -49,7 +45,6 @@ namespace cadastro_de_veiculos
             AbrirFilhoMdi(() => new FormListagem(), formAberto => formAberto.CarregarVeiculos());
         }
 
-
         private void excluirCadastrosToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AbrirCadastro();
@@ -76,7 +71,7 @@ namespace cadastro_de_veiculos
 
         private void txtVisuCadastro_TextChanged(object sender, EventArgs e)
         {
-            
+
         }
     }
 }
