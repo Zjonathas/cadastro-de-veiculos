@@ -1,4 +1,4 @@
-﻿namespace cadastro_de_veiculos
+namespace cadastro_de_veiculos
 {
     internal static class Program
     {
@@ -6,9 +6,7 @@
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-
-            // O Application.Run será descomentado assim que o FormPrincipal (MDI) for adicionado
-             Application.Run(new FormPrincipal());
+            Application.Run(new FormPrincipal());
         }
     }
 }

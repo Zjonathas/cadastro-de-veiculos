@@ -68,10 +68,5 @@ namespace cadastro_de_veiculos
         {
             AbrirListagem();
         }
-
-        private void txtVisuCadastro_TextChanged(object sender, EventArgs e)
-        {
-
-        }
     }
 }
